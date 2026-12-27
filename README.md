@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @ujwal2110
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ... ujwalj00@gmail.com
+- 👋 Hi, I’m @ujwalj0
+- 👀 I’m interested in C, JS
+- 🌱 I’m currently an undergrad student
+- 💞️ I’m looking to collaborate on my report card project
+- 📫 How to reach me : ujwalj00@gmail.com
 
 <!---
 ujwal2110/ujwal2110 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
